@@ -1,15 +1,29 @@
-# HDS-F26-Group04-Vores-emne
-For group 4 to explore ... our theme
-Pproject title:
-Course name: SDU Health Data Science E26
-Group members:
-  Sylvester Bredahl Wiig
-  Oliver Dalsgaard
-  Mads Bregndahl Jensen
-  Katalin Montserrat Jørgensen
-Project description:
-Research question:
-Paper:
-Dataset:
-Access instructions:
-PProject status:
+# Project Title
+
+## Health Data Science — Fall 2026
+
+### Group members
+- Oliver Dalsgaard
+- Sylvester Bredahl Wiig
+- Mads Bregndahl Jensen
+- Katalin Montserrat Jørgensen
+
+## Project description
+Briefly describe your project.
+
+## Research question
+What question are you trying to answer?
+
+## Original paper
+Title:
+Authors:
+DOI / URL:
+
+## Dataset
+Dataset name:
+Source:
+PhysioNet URL:
+Access type:
+
+## Project status
+Work in progress.
