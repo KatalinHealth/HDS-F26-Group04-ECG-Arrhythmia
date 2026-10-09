@@ -9,7 +9,7 @@
 - Katalin Montserrat Jørgensen
 
 ## Project description
-Briefly describe your project.
+In this project we will investigate how to identify Atrial fibrillation. It is a heart rhythm disorder characterized by a fast, chaotic, and irregular heartbeat. Atrial fibrillation is generally not immediately life-threatening, but it significantly increases the risk of stroke (blood clots created in the heart travelling to the brain) and heart failure from overwork and weakening of the heart muscle over time.
 
 ## Research question
 What question are you trying to answer?
@@ -24,6 +24,7 @@ https://doi.org/10.13026/C2F305
 Dataset name: MIT-BIH Arrhythmia Database  
 PhysioNet URL: https://physionet.org/content/mitdb/1.0.0/  
 Access type: Open access
+Data is streamed live using wfdb
 
 ## Project status
 Work in progress.
