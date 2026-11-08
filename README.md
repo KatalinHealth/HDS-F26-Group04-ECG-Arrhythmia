@@ -41,11 +41,11 @@ In an EKG signal, AFIB is mainly characterized by Missing P-waves and irregular 
 
 We have built a Python pipeline (`wfdb`, `pandas`, `numpy`, `matplotlib`) to analyze the data:
 
-1. **Signal Quality Inspection (Mads & Oliver):**
+1. **Signal Quality Inspection:**
    - Created a data manifest to ensure correct sampling rate (360 Hz) and clean data streams.
    - Built audit metrics (`missing_fraction`, `std`, `amplitude_range`, `derivative_rms`) to compare signal noise between healthy (`100`) and unhealthy (`202`) records.
 
-2. **Annotation & Rhythm Tracking (Sylvester):**
+2. **Annotation & Rhythm Tracking:**
    - Extracted heartbeat markers (e.g., `N` for normal beat, `A` for atrial premature beat, `V` for ventricular beat).
    - Mapped rhythm transition notes from `aux_note` (e.g., `(AFIB`, `(AFL`, `(N`).
 
