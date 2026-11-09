@@ -21,7 +21,7 @@ In an EKG signal, AFIB is mainly characterized by Missing P-waves and irregular 
 
 **Sub-questions**
 1. How do signal quality metrics differ between normal heartbeats and AFIB episodes?
-2. Can we reliably identify the exanxt moments when a rhythm changes using sliding temporal windows?
+2. Can we reliably identify the exact moments when a rhythm changes?
 
 ### Dataset overview
 - **Database:** MIT-BIH Arrhythmia database ([PhysioNet])(https://physionet.org/content/mitdb/1.0.0/)
@@ -53,15 +53,12 @@ We have built a Python pipeline (`wfdb`, `pandas`, `numpy`, `matplotlib`) to ana
    - EKG signals change over time. We calculate intervals between heartbeats ($\Delta t$) in smaller **sliding time windows** (e.g., 10–30 seconds) to catch short AFIB episodes.
 
 
-## References
-- **Original Paper:** Pollard et al. (2026). *PhysioNet as a global platform for biomedical research*. Nature Health. [DOI: 10.1038/s44360-026-00096-z](https://doi.org/10.1038/s44360-026-00096-z)
-- **PhysioNet Resource:** [DOI: 10.13026/C2F305](https://doi.org/10.13026/C2F305)
+## Original paper
+Pollard, T., Moody, B. E., Lehman, L., Gow, B., Fernandes, C., Xie, C., Johnson, A., Mark, R. G., & Heldt, T. (2026). PhysioNet as a global platform for biomedical research. Nature Health. https://doi.org/10.1038/s44360-026-00096-z. Available from: https://rdcu.be/faatM  
 
 
 
 ## Mulig slet herfra
-## Original paper
-Pollard, T., Moody, B. E., Lehman, L., Gow, B., Fernandes, C., Xie, C., Johnson, A., Mark, R. G., & Heldt, T. (2026). PhysioNet as a global platform for biomedical research. Nature Health. https://doi.org/10.1038/s44360-026-00096-z. Available from: https://rdcu.be/faatM  
 
 ## Physionet
 https://doi.org/10.13026/C2F305
