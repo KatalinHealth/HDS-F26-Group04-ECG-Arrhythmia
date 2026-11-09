@@ -12,12 +12,12 @@
 In this project we will investigate how to identify Atrial fibrillation. It is a heart rhythm disorder characterized by a fast, chaotic, and irregular heartbeat. Atrial fibrillation is generally not immediately life-threatening, but it significantly increases the risk of stroke (blood clots created in the heart travelling to the brain) and heart failure from overwork and weakening of the heart muscle over time.
 
 ## New project Description
-In this project, we investigate how to identify Atrial Fibrillation (AFIB) using EKG signal analysis
+In this project, we investigate how to identify Atrial Fibrillation (AFIB) using ECG signal analysis
 AFIB is a heart rhythm disorder where the upper chambers of the heart beat fast and irregularly. While not immediately life-threatening, iit greatly increases the risk of stroke and heart failure over time.
-In an EKG signal, AFIB is mainly characterized by Missing P-waves and irregular timing between heartbeats.
+In an ECG signal, AFIB is mainly characterized by Missing P-waves and irregular timing between heartbeats.
 
 ## Research question
-**Main Question:** How effectively can we detect Atrial Fibrillation (AFIB) using EKG signal channels and heartbeat interval variability from the MIT-BIH Arrhytmia Database?
+**Main Question:** How effectively can we detect Atrial Fibrillation (AFIB) using ECG signal channels and heartbeat interval variability from the MIT-BIH Arrhytmia Database?
 
 **Sub-questions**
 1. How do signal quality metrics differ between normal heartbeats and AFIB episodes?
@@ -32,7 +32,7 @@ In an EKG signal, AFIB is mainly characterized by Missing P-waves and irregular 
 - **Record 202** Target record containing AFIB and Atrial flutter episodes.
 - **Record 100** Reference record from a healthy person
 
-### EKG Channels Explanation
+### ECG Channels Explanation
 - **MLII:** Measures overall heartbeat rhythm. Good for detecting peak heartbeats (R-peaks) and calculating time between beats.
 - **V1 / V5 (Chest Leads):** 
   - **V1 (Record 202):** Placed on the right side of the chest. Great for looking directly at atrial activity (P-waves and fibrillatory waves).
@@ -50,7 +50,7 @@ We have built a Python pipeline (`wfdb`, `pandas`, `numpy`, `matplotlib`) to ana
    - Mapped rhythm transition notes from `aux_note` (e.g., `(AFIB`, `(AFL`, `(N`).
 
 3. **Time-Window Analysis:**
-   - EKG signals change over time. We calculate intervals between heartbeats ($\Delta t$) in smaller **sliding time windows** (e.g., 10–30 seconds) to catch short AFIB episodes.
+   - ECG signals change over time. We calculate intervals between heartbeats ($\Delta t$) in smaller **sliding time windows** (e.g., 10–30 seconds) to catch short AFIB episodes.
 
 
 ## Original paper
