@@ -56,8 +56,8 @@ Atrial Fibrillation (AFIB) is a heart rhythm disorder in which the upper chamber
 
 ### ECG channel explanation
 
-- **MLII:** Standard limb lead II. Good for detecting R-peaks and calculating inter-beat intervals.
-- **V1 (Record 202):** Right-side chest lead — useful for observing atrial activity (P-waves and fibrillatory waves).
+- **MLII:** Modified limb lead II. Good for detecting R-peaks and calculating inter-beat intervals.
+- **V1 (Record 202):** Chest lead — useful for observing atrial activity (P-waves and fibrillatory waves).
 
 ---
 
