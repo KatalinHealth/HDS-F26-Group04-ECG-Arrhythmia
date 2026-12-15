@@ -10,7 +10,7 @@ Instructor: Abdolrahman (Rahman) Peimankar
 - Oliver Dalsgaard
 - Sylvester Bredahl Wiig
 - Mads Bregndahl Jensen
-- Katalin Montserrat Jørgensen
+- A. Katalin Montserrat Jørgensen
 
 ---
 
@@ -22,7 +22,7 @@ Instructor: Abdolrahman (Rahman) Peimankar
 
 ## Background
 
-Atrial Fibrillation (AFIB) is a heart rhythm disorder in which the upper chambers of the heart beat fast and irregularly. While not immediately life-threatening, it significantly increases the risk of stroke and heart failure over time. In an ECG signal, AFIB is primarily characterised by irregular and shorter R–R intervals.
+Atrial Fibrillation (AFIB) is a heart rhythm disorder in which the chambers of the heart beat fast and irregularly. While not immediately life-threatening, it significantly increases the risk of stroke and heart failure over time. In an ECG signal, AFIB is primarily characterized by irregular and shorter R–R intervals.
 
 ## Citations
 ### PhysioNet
@@ -52,12 +52,12 @@ Atrial Fibrillation (AFIB) is a heart rhythm disorder in which the upper chamber
 | Record | Description |
 |--------|-------------|
 | **202** |  Initial inspection |
-| 201, 203, 210, 217, 219, 221, 222 | Addtional records |
+| 201, 203, 210, 217, 219, 221, 222 | Additional records |
 
 ### ECG channel explanation
 
 - **MLII:** Modified limb lead II. Good for detecting R-peaks and calculating inter-beat intervals.
-- **V1 (Record 202):** Chest lead — useful for observing atrial activity (P-waves and fibrillatory waves).
+- **V1:** Chest lead — useful for observing atrial activity (P-waves and fibrillatory waves).
 
 ---
 
@@ -65,7 +65,7 @@ Atrial Fibrillation (AFIB) is a heart rhythm disorder in which the upper chamber
 
 ```
 Data access (wfdb) → Signal quality inspection → Annotation & rhythm tracking
-  → 10-second windowing → HR feature extraction → GroupShuffleSplit
+  → 10-second windowing with 50% overlap → HR feature extraction → GroupShuffleSplit
   → Model training → Evaluation (Confusion matrix, ROC/AUC)
 ```
 
@@ -83,13 +83,12 @@ Quality metrics computed per window (`basic_quality_metrics`):
 
 ### 3. Feature extraction
 
-10-second overlapping windows over the MLII channel. Five HR features computed per window:
+10-second overlapping windows over the MLII channel. Five HR features selected per window:
 
 | Feature | Description |
 |---------|-------------|
 | `sdnn` | Standard deviation of R–R intervals (ms) |
 | `rmssd_s` | Root mean square of successive R–R differences (s) |
-| `rr_range` | Range of R–R intervals (max − min) |
 | `cv_rr` | Coefficient of variation of R–R intervals |
 | `heart_rate` | Mean heart rate (bpm) derived from R–R intervals |
 
@@ -101,13 +100,13 @@ Quality metrics computed per window (`basic_quality_metrics`):
 
 | Model | Implementation |
 |-------|---------------|
-| Logistic Regression | `sklearn.Pipeline` with `StandardScaler` + `LogisticRegression(max_iter=1000)` |
-| Decision Tree | `DecisionTreeClassifier(max_depth=3, random_state=42)` |
+| Logistic Regression | `sklearn.Pipeline` with `StandardScaler` + `LogisticRegression(class_weight = "balanced", max_iter=1000)` |
+| Decision Tree | `DecisionTreeClassifier(class_weight = "balanced", max_depth=3, random_state=42)` |
 
 ### 6. Evaluation
 
 - Confusion matrix (displayed with `ConfusionMatrixDisplay`)
-- Sensitivity, Specificity, Accuracy
+- Sensitivity, Specificity and Accuracy
 - ROC curve and AUC for both models
 
 ---
@@ -151,8 +150,10 @@ HDS-F26-Group04-ECG-Arrhythmia/
 | Logistic Regression | ✅ Done |
 | Decision Tree | ✅ Done |
 | Confusion matrix & ROC/AUC | ✅ Done |
-| Feature boxplot visualisation | 🔲 In progress (Katalin) |
-| Tree feature importance | 🔲 In progress (Sylvester) |
-| Docker containerisation | 🔲 Planned |
+| Feature boxplot visualisation | ✅ Done |
+| Tree feature importance | ✅ Done |
+| Docker file | ✅ Done |
+
+Final version 
 
 ---
