@@ -115,6 +115,14 @@ Quality metrics computed per window (`basic_quality_metrics`):
 
 ```
 HDS-F26-Group04-ECG-Arrhythmia/
+├── docker_project
+│   └── Dockerfile
+│   └── README.md
+│   └── decision_tree_model.joblib
+│   └── logistic_regression_model.joblib
+│   └── requirements.txt
+│   └── run_project.py
+│   └── test.csv
 ├── Group4_project_file.ipynb        # Main project notebook
 ├── Group4_physionet_wfdb_exploration.ipynb  # Initial data exploration
 ├── data/
