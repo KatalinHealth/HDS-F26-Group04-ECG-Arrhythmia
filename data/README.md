@@ -1,9 +1,16 @@
-hds_assignment 2- Sylvester - project note: 
+## Data
 
-- why this dataset may be suitable for your project;
-It is open access and fully annotated. Every beat has been manually labelled and verified by cardiologists. 
+This project uses the MIT-BIH Arrhythmia Database from PhysioNet.
 
-- one possible difficulty or limitation.
-Records can contain, unclassifiable beats (Q) or noice.
-Depending on the chosen heart condition, there can be variation in how often it appears in the data, on different channels and therefore in how usable the findings are.
+Dataset:
+https://physionet.org/content/mitdb/
 
+The data are not included in this repository.
+
+The Python WFDB package is used to access records directly from PhysioNet.
+
+Python example:
+
+import wfdb
+
+record = wfdb.rdrecord("100", pn_dir="mitdb")
